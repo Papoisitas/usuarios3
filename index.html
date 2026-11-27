@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Registro de Usuarios</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+
+    <h1>Registro de Usuarios</h1>
+
+    <img src="usuario.png" width="100">
+
+    <form>
+
+        <label>Nombre:</label>
+        <input type="text" id="nombre">
+
+        <br><br>
+
+        <label>Apellido Paterno:</label>
+        <input type="text" id="apellidoPaterno">
+
+        <br><br>
+
+        <label>Apellido Materno:</label>
+        <input type="text" id="apellidoMaterno">
+
+        <br><br>
+
+        <label>Teléfono:</label>
+        <input type="tel" id="telefono">
+
+        <br><br>
+
+        <label>Dirección:</label>
+        <input type="text" id="direccion">
+
+        <br><br>
+
+        <label>Correo Electrónico:</label>
+        <input type="email" id="correo">
+
+        <br><br>
+
+        <button type="button" onclick="enviar()">Enviar</button>
+
+    </form>
+
+    <h2>Usuarios Registrados</h2>
+
+    <ul id="registros"></ul>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
